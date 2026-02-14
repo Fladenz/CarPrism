@@ -1,1 +1,14 @@
-/* You can add global styles to this file, and also import other style files */
+
+:root {
+	--bg-color: #000;
+	--accent-color: #9d4edd;
+	--text-color: #ffffff;
+	--text-muted: #b3b3b3;
+}
+
+html, body {
+	background-color: #000 !important;
+	color: var(--text-color);
+	overflow-x: hidden;
+	font-family: 'Segoe UI', sans-serif;
+}
